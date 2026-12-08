@@ -2,6 +2,8 @@
 main:
   - title: "书架"
     url: /vocal/
+  - title: "Vocal Practice"
+    url: https://minchao-sun.github.io/VocalPractice/
   - title: "Quick-Start Guide"
     url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
   - title: "About"
